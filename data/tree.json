@@ -1,5 +1,5 @@
 {
- "version": 170,
+ "version": 204,
  "trees": [
   {
    "id": "whole-family",
@@ -290,8 +290,9 @@
    },
    "death": {
     "date": "1977-06-21",
-    "place": "Dehra Dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "photo": "photos/P0014-1795191970816.jpg",
    "parents": [
     "P0008"
@@ -315,8 +316,9 @@
    },
    "death": {
     "date": "1972-08-17",
-    "place": "Dehra Dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "photo": "photos/P0015-1795191953419.jpg",
    "parents": [],
    "spouses": [
@@ -443,14 +445,16 @@
   },
   "P0021": {
    "name": "Madan Gopal Bhatnagar",
+   "gender": "M",
    "birth": {
     "date": "1924-03-17",
     "place": "Faizabad"
    },
    "death": {
     "date": "2014-11-04",
-    "place": "Dehra Dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_d66e7a20c2.jpeg",
    "parents": [
     "P0014",
@@ -465,8 +469,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Faizabad"
+   }
   },
   "P0022": {
    "name": "Vidya Devi Bhatnagar",
@@ -477,8 +480,9 @@
    },
    "death": {
     "date": "2004-01-29",
-    "place": "Dehra Dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "parents": [],
    "spouses": [
     {
@@ -489,8 +493,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Anup Shahar"
+   }
   },
   "P0023": {
    "name": "Jagdish Saran Bhatnagar",
@@ -501,8 +504,9 @@
    },
    "death": {
     "date": "2013-03-13",
-    "place": "Dehra Dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_3028852d36.jpeg",
    "parents": [
     "P0014",
@@ -517,8 +521,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Faizabad"
+   }
   },
   "P0024": {
    "name": "Kunti Bhatnagar",
@@ -531,6 +534,7 @@
     "date": "2011-12-15",
     "place": "Chandigarh"
    },
+   "location": "Dehradun",
    "parents": [],
    "spouses": [
     {
@@ -541,8 +545,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Chilbila"
+   }
   },
   "P0025": {
    "name": "Savitri Bhatnagar",
@@ -577,6 +580,7 @@
    "death": {
     "place": "Delhi"
    },
+   "location": "Delhi",
    "notes": "Sikandrabad",
    "parents": [],
    "spouses": [
@@ -588,8 +592,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dayal"
+   }
   },
   "P0027": {
    "name": "Gopal Krishna Bhatnagar",
@@ -599,8 +602,9 @@
    },
    "death": {
     "date": "2014-03-17",
-    "place": "Dehra Dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_fdfe021e40.jpeg",
    "parents": [
     "P0014",
@@ -626,8 +630,9 @@
    },
    "death": {
     "date": "2018-08-28",
-    "place": "Dehra Dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_e20dd73823.jpeg",
    "parents": [],
    "spouses": [
@@ -639,8 +644,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Sherkot"
+   }
   },
   "P0029": {
    "name": "Prem Shankar Bhatnagar",
@@ -650,8 +654,9 @@
    },
    "death": {
     "date": "2006-01-23",
-    "place": "Dehra Dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_9bd12d1694.jpeg",
    "parents": [
     "P0014",
@@ -675,6 +680,7 @@
     "date": "1943-01-12",
     "place": "Harthala"
    },
+   "location": "Dehradun",
    "photo": "photos/img_21392c4890.jpeg",
    "parents": [],
    "spouses": [
@@ -686,8 +692,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Harthala"
+   }
   },
   "P0031": {
    "name": "Rajendra Kumar Bhatnagar",
@@ -790,6 +795,7 @@
     "date": "1961-06-16",
     "place": "Dehradun"
    },
+   "location": "Mandi",
    "photo": "photos/img_12cdbd3c43.jpeg",
    "parents": [
     "P0021",
@@ -804,8 +810,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehradun"
+   }
   },
   "P0036": {
    "name": "Kamal Kapoor",
@@ -1220,6 +1225,7 @@
     "date": "1990-05-06",
     "place": "Dehra Dun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_49cfff8e85.jpeg",
    "parents": [],
    "spouses": [
@@ -1231,8 +1237,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra Dun"
+   }
   },
   "P0055": {
    "name": "Akshat Bhatnagar",
@@ -2080,8 +2085,9 @@
    },
    "death": {
     "date": "2013-09-22",
-    "place": "Dehra dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "parents": [
     "P0019",
     "P0020"
@@ -2094,8 +2100,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra dun"
+   }
   },
   "P0099": {
    "name": "Vimla",
@@ -2122,6 +2127,7 @@
     "date": "1947-08-07",
     "place": "Dehra dun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_46816868aa.jpeg",
    "parents": [
     "P0019",
@@ -2136,8 +2142,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra dun"
+   }
   },
   "P0101": {
    "name": "Satish Kapoor",
@@ -2147,8 +2152,9 @@
    },
    "death": {
     "date": "2014-11-30",
-    "place": "Dehra dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "parents": [],
    "spouses": [
     {
@@ -2159,15 +2165,15 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra dun"
+   }
   },
   "P0102": {
    "name": "Anil(Madhav)",
    "birth": {
     "date": "1956-06-22",
-    "place": "Dehra dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "parents": [
     "P0019",
     "P0020"
@@ -2180,8 +2186,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra dun"
+   }
   },
   "P0103": {
    "name": "Krishna",
@@ -2190,6 +2195,7 @@
     "date": "1966-10-05",
     "place": "Dehra Dun"
    },
+   "location": "Dehradun",
    "parents": [],
    "spouses": [
     {
@@ -2199,8 +2205,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra Dun"
+   }
   },
   "P0104": {
    "name": "Bina",
@@ -2209,6 +2214,7 @@
     "date": "1958-06-08",
     "place": "Dehra dun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_594e636135.jpeg",
    "parents": [
     "P0019",
@@ -2223,8 +2229,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra dun"
+   }
   },
   "P0105": {
    "name": "Narendra Rotela",
@@ -2232,6 +2237,7 @@
     "date": "1955-08-26",
     "place": "Dehra dun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_f1c1fbd1e9.jpeg",
    "parents": [],
    "spouses": [
@@ -2243,8 +2249,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra dun"
+   }
   },
   "P0106": {
    "name": "Deepak",
@@ -2884,6 +2889,10 @@
   },
   "P0143": {
    "name": "Riya",
+   "birth": {
+    "place": "Dehra Dun"
+   },
+   "location": "Dehradun",
    "parents": [
     "P0128",
     "P0129"
@@ -2892,11 +2901,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "birth": {
-    "place": "Dehra Dun"
-   },
-   "location": "Dehra Dun"
+   }
   },
   "P0144": {
    "name": "Siddhant",
@@ -3170,6 +3175,7 @@
     "date": "1968-05-18",
     "place": "Dehra Dun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_0cb8d2c2be.jpeg",
    "parents": [],
    "spouses": [
@@ -3181,8 +3187,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra Dun"
+   }
   },
   "P0159": {
    "name": "Sanjeev",
@@ -3276,6 +3281,7 @@
     "date": "1970-05-21",
     "place": "Roorkee"
    },
+   "location": "Dehradun",
    "photo": "photos/img_072f80d848.jpeg",
    "parents": [
     "P0027",
@@ -3290,8 +3296,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Roorkee"
+   }
   },
   "P0164": {
    "name": "Pooja",
@@ -3299,6 +3304,7 @@
     "date": "1973-07-19",
     "place": "Dehra Dun"
    },
+   "location": "Dehradun",
    "photo": "photos/img_2544e50c95.jpeg",
    "parents": [],
    "spouses": [
@@ -3310,8 +3316,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Dehra Dun"
+   }
   },
   "P0165": {
    "name": "Amit",
@@ -3319,6 +3324,7 @@
     "date": "1973-01-18",
     "place": "Kalagarh"
    },
+   "location": "Dehradun",
    "photo": "photos/img_792af661a6.jpeg",
    "parents": [
     "P0027",
@@ -3328,8 +3334,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Kalagarh"
+   }
   },
   "P0166": {
    "name": "Raghav",
@@ -3848,6 +3853,7 @@
    "birth": {
     "date": "1947-08-19"
    },
+   "location": "Noida",
    "photo": "photos/img_c58607b1b6.jpeg",
    "parents": [
     "P0192"
@@ -7109,8 +7115,9 @@
    },
    "death": {
     "date": "2020-01-11",
-    "place": "Dehra Dun"
+    "place": "Dehradun"
    },
+   "location": "Dehradun",
    "notes": "Vijay Nandan; 23.01.1975; Dehra Dun",
    "photo": "photos/img_cb4c5a0e88.jpeg",
    "parents": [
@@ -7124,8 +7131,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Faizabad"
+   }
   },
   "P0432": {
    "name": "Vineet",
@@ -7133,6 +7139,7 @@
     "date": "1951-05-07",
     "place": "Lucknow"
    },
+   "location": "Dehradun",
    "photo": "photos/img_6979f12ff4.jpeg",
    "parents": [
     "P0431"
@@ -7146,8 +7153,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Lucknow"
+   }
   },
   "P0433": {
    "name": "Vibha",
@@ -7156,6 +7162,7 @@
     "date": "1954-09-02",
     "place": "Shimla"
    },
+   "location": "Dehradun",
    "photo": "photos/img_8bfffce32b.jpeg",
    "parents": [],
    "spouses": [
@@ -7167,8 +7174,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Shimla"
+   }
   },
   "P0434": {
    "name": "Manju",
@@ -7202,6 +7208,7 @@
     "date": "1950-01-01",
     "place": "Meerut"
    },
+   "location": "Dehradun",
    "parents": [],
    "spouses": [
     {
@@ -7212,8 +7219,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Meerut"
+   }
   },
   "P0436": {
    "name": "Ankur",
@@ -7245,6 +7251,7 @@
     "date": "1978-08-18",
     "place": "Bilas Pur"
    },
+   "location": "Chandigarh",
    "photo": "photos/img_5d88d29eb7.jpeg",
    "parents": [],
    "spouses": [
@@ -7256,8 +7263,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Bilas Pur"
+   }
   },
   "P0438": {
    "name": "Anuj",
@@ -7289,6 +7295,7 @@
     "date": "1980-07-27",
     "place": "Nagpur"
    },
+   "location": "Dehradun",
    "photo": "photos/img_efe2d15418.jpeg",
    "parents": [],
    "spouses": [
@@ -7300,8 +7307,7 @@
    "show": {
     "dob": null,
     "address": null
-   },
-   "location": "Nagpur"
+   }
   },
   "P0440": {
    "name": "Abhilasha",
